@@ -38,7 +38,7 @@ export default function Training() {
 
   const fields = [
     { name: 'training_name', label: 'Training Name' },
-    { name: 'duration', label: 'Duration (Days)' },
+    // { name: 'duration', label: 'Duration (Days)' },
     { name: 'start_date', label: 'Start Date' },
     { name: 'end_date', label: 'End Date' },
     { name: 't_p_id', label: 'Training ID' },
@@ -50,8 +50,8 @@ export default function Training() {
         <h2>🎯 Training</h2>
         <div className="filters">
           <input name="training_name" placeholder="Search by Training Name" value={filters.training_name} onChange={handleChange} />
-          <input name="duration" placeholder="Search by Duration" value={filters.duration} onChange={handleChange} />
-          <input name="t_p_id" placeholder="Search by Personnel ID" value={filters.t_p_id} onChange={handleChange} />
+          {/* <input name="duration" placeholder="Search by Duration" value={filters.duration} onChange={handleChange} /> */}
+          {/* <input name="t_p_id" placeholder="Search by training ID" value={filters.t_p_id} onChange={handleChange} /> */}
           <button className="add-btn" onClick={() => setShowForm(true)}>➕ Add Training</button>
         </div>
       </div>

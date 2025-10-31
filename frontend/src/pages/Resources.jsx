@@ -49,7 +49,7 @@ export default function Resources() {
       <div className="page-header">
         <h2>📦 Resources</h2>
         <div className="filters">
-          <input name="resource_name" placeholder="Search by Resource" value={filters.resource_name} onChange={handleChange} />
+          {/* <input name="resource_name" placeholder="Search by Resource" value={filters.resource_name} onChange={handleChange} /> */}
           <input name="assigned_p_id" placeholder="Search by Personnel ID" value={filters.assigned_p_id} onChange={handleChange} />
           <input name="assigned_unit_id" placeholder="Search by Unit ID" value={filters.assigned_unit_id} onChange={handleChange} />
           <input name="start_date" placeholder="Search by Start Date" value={filters.start_date} onChange={handleChange} />

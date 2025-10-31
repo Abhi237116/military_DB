@@ -6,7 +6,6 @@ export const getTraining = (req, res) => {
     SELECT 
       T.training_id,
       T.training_name,
-      T.duration,
       T.start_date,
       T.end_date,
       CONCAT(P.F_name, ' ', P.L_name) AS personnel_name

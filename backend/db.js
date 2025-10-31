@@ -3,7 +3,8 @@ export const db = mysql.createConnection({
   host: 'localhost',
   user: 'root',
   password: 'Abhi$0203',        // your MySQL password
-  database: 'military_db'
+  database: 'military_db',
+  port: 3306 
 });
 
 db.connect(err => {
